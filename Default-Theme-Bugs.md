@@ -1,0 +1,1 @@
+[Dropdown Menus in NavBar are NOT responsive](https://github.com/vuejs/vuepress/issues/2345)
